@@ -24,16 +24,6 @@ Download the CSV into `data/`, then run each notebook in `notebooks/` from top t
 3. `03_model_training.ipynb`: hyperparameter tuning with 5-fold cross-validation
 4. `04_evaluation.ipynb`: confusion matrices, feature importance, ROC-AUC, results table
 
-## Structure
-| Folder | Contents |
-|---|---|
-| `data/` | Download instructions |
-| `notebooks/` | The four notebooks above |
-| `src/` | Shared data preparation |
-| `figures/` | Plots used in the report and slides |
-| `report/` | Research report (PDF) |
-| `slides/` | Presentation (PPTX) |
-
 ## Key results (5-fold cross-validation)
 | Model | Accuracy | F1 (success) | ROC-AUC |
 |---|---|---|---|
