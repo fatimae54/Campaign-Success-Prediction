@@ -1,0 +1,7 @@
+pandas>=3.0
+numpy>=2.0
+scikit-learn>=1.6
+imbalanced-learn>=0.13
+matplotlib>=3.9
+openpyxl>=3.1
+jupyter
